@@ -40,13 +40,13 @@
 ; ### INTERRUPT VECTORS ###
 .cseg		     ; segment pami?ci kodu programu 
 
-.org	 0      rjmp	_main	 ; skok do programu g?ównego
+.org	 0      rjmp	_main	 ; skok do main
 .org OC1Aaddr	rjmp  _Timer_ISR
-.org PCIBaddr   rjmp  _ExtInt_ISR ; skok do procedury obs?ugi przerwania zenetrznego 
+.org PCIBaddr   rjmp  _ExtInt_ISR ; skok do zewnetrzeneego przerwania
 
 ; ### INTERRUPT SEERVICE ROUTINES ###
 
-_ExtInt_ISR: 	 ; procedura obs?ugi przerwania zewnetrznego
+_ExtInt_ISR: 	 ; dzialanie przerwiania isr
 
  push R16
  push R17
