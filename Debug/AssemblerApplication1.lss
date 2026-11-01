@@ -1,22 +1,32 @@
 
-AVRASM ver. 2.2.8  C:\Users\szoninski\Documents\Atmel Studio\7.0\projekt_assembler_pocz\AssemblerApplication1\main.asm Tue Oct 20 22:02:45 2026
+AVRASM ver. 2.2.8  C:\Users\szoninski\Documents\Atmel Studio\7.0\projekt_assembler_pocz\AssemblerApplication1\main.asm Sun Nov 01 20:25:08 2026
 
-[builtin](2): Including file 'C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATtiny_DFP\1.10.348\avrasm\inc\tn2313def.inc'
-[builtin](2): Including file 'C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATtiny_DFP\1.10.348\avrasm\inc\tn2313def.inc'
+[builtin](2): Including file 'C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATtiny_DFP\1.10.348\avrasm\inc\tn2313Adef.inc'
+C:\Users\szoninski\Documents\Atmel Studio\7.0\projekt_assembler_pocz\AssemblerApplication1\main.asm(234): warning: .def: 'XL' redefinition (r26->r16)
+C:\Users\szoninski\Documents\Atmel Studio\7.0\projekt_assembler_pocz\AssemblerApplication1\main.asm(235): warning: .def: 'XH' redefinition (r27->r17)
+C:\Users\szoninski\Documents\Atmel Studio\7.0\projekt_assembler_pocz\AssemblerApplication1\main.asm(236): warning: .def: 'YL' redefinition (r28->r18)
+C:\Users\szoninski\Documents\Atmel Studio\7.0\projekt_assembler_pocz\AssemblerApplication1\main.asm(237): warning: .def: 'YH' redefinition (r29->r19)
+C:\Users\szoninski\Documents\Atmel Studio\7.0\projekt_assembler_pocz\AssemblerApplication1\main.asm(239): warning: Register r16 already defined by the .DEF directive
+C:\Users\szoninski\Documents\Atmel Studio\7.0\projekt_assembler_pocz\AssemblerApplication1\main.asm(240): warning: Register r17 already defined by the .DEF directive
+C:\Users\szoninski\Documents\Atmel Studio\7.0\projekt_assembler_pocz\AssemblerApplication1\main.asm(241): warning: Register r18 already defined by the .DEF directive
+C:\Users\szoninski\Documents\Atmel Studio\7.0\projekt_assembler_pocz\AssemblerApplication1\main.asm(242): warning: Register r19 already defined by the .DEF directive
+C:\Users\szoninski\Documents\Atmel Studio\7.0\projekt_assembler_pocz\AssemblerApplication1\main.asm(287): warning: Register r24 already defined by the .DEF directive
+C:\Users\szoninski\Documents\Atmel Studio\7.0\projekt_assembler_pocz\AssemblerApplication1\main.asm(288): warning: Register r25 already defined by the .DEF directive
+[builtin](2): Including file 'C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATtiny_DFP\1.10.348\avrasm\inc\tn2313Adef.inc'
                                  
-                                 .equ Digits_P = PORTB
+                                 .cseg         
                                  
-                                 ;***** Created: 2011-02-09 12:04 ******* Source: ATtiny2313.xml **********
+                                 ;***** Created: 2011-02-09 12:04 ******* Source: ATtiny2313A.xml *********
                                  ;*************************************************************************
                                  ;* A P P L I C A T I O N   N O T E   F O R   T H E   A V R   F A M I L Y
                                  ;* 
                                  ;* Number            : AVR000
-                                 ;* File Name         : "tn2313def.inc"
-                                 ;* Title             : Register/Bit Definitions for the ATtiny2313
+                                 ;* File Name         : "tn2313Adef.inc"
+                                 ;* Title             : Register/Bit Definitions for the ATtiny2313A
                                  ;* Date              : 2011-02-09
                                  ;* Version           : 2.35
                                  ;* Support E-mail    : avr@atmel.com
-                                 ;* Target MCU        : ATtiny2313
+                                 ;* Target MCU        : ATtiny2313A
                                  ;* 
                                  ;* DESCRIPTION
                                  ;* When including this file in the assembly program file, all I/O register 
@@ -44,15 +54,15 @@ AVRASM ver. 2.2.8  C:\Users\szoninski\Documents\Atmel Studio\7.0\projekt_assembl
                                  ;* ...                         ;otherwise do something else
                                  ;*************************************************************************
                                  
-                                 #ifndef _TN2313DEF_INC_
-                                 #define _TN2313DEF_INC_
+                                 #ifndef _TN2313ADEF_INC_
+                                 #define _TN2313ADEF_INC_
                                  
                                  
                                  #pragma partinc 0
                                  
                                  ; ***** SPECIFY DEVICE ***************************************************
-                                 .device ATtiny2313
-                                 #pragma AVRPART ADMIN PART_NAME ATtiny2313
+                                 .device ATtiny2313A
+                                 #pragma AVRPART ADMIN PART_NAME ATtiny2313A
                                  .equ	SIGNATURE_000	= 0x1e
                                  .equ	SIGNATURE_001	= 0x91
                                  .equ	SIGNATURE_002	= 0x0a
@@ -94,7 +104,7 @@ AVRASM ver. 2.2.8  C:\Users\szoninski\Documents\Atmel Studio\7.0\projekt_assembl
                                  .equ	GTCCR	= 0x23
                                  .equ	TCCR1C	= 0x22
                                  .equ	WDTCR	= 0x21
-                                 .equ	PCMSK	= 0x20
+                                 .equ	PCMSK0	= 0x20
                                  .equ	EEAR	= 0x1e
                                  .equ	EEDR	= 0x1d
                                  .equ	EECR	= 0x1c
@@ -118,6 +128,10 @@ AVRASM ver. 2.2.8  C:\Users\szoninski\Documents\Atmel Studio\7.0\projekt_assembl
                                  .equ	UCSRB	= 0x0a
                                  .equ	UBRRL	= 0x09
                                  .equ	ACSR	= 0x08
+                                 .equ	BODCR	= 0x07
+                                 .equ	PRR	= 0x06
+                                 .equ	PCMSK2	= 0x05
+                                 .equ	PCMSK1	= 0x04
                                  .equ	UCSRC	= 0x03
                                  .equ	UBRRH	= 0x02
                                  .equ	DIDR	= 0x01
@@ -277,19 +291,6 @@ AVRASM ver. 2.2.8  C:\Users\szoninski\Documents\Atmel Studio\7.0\projekt_assembl
                                  .equ	WDIF	= 7	; Watchdog Timeout Interrupt Flag
                                  
                                  
-                                 ; ***** EXTERNAL_INTERRUPT ***********
-                                 ; GIMSK - General Interrupt Mask Register
-                                 .equ	PCIE	= 5	; 
-                                 .equ	INT0	= 6	; External Interrupt Request 0 Enable
-                                 .equ	INT1	= 7	; External Interrupt Request 1 Enable
-                                 
-                                 ; EIFR - Extended Interrupt Flag Register
-                                 .equ	GIFR	= EIFR	; For compatibility
-                                 .equ	PCIF	= 5	; 
-                                 .equ	INTF0	= 6	; External Interrupt Flag 0
-                                 .equ	INTF1	= 7	; External Interrupt Flag 1
-                                 
-                                 
                                  ; ***** USART ************************
                                  ; UDR - USART I/O Data Register
                                  .equ	UDR0	= 0	; USART I/O Data Register bit 0
@@ -332,7 +333,10 @@ AVRASM ver. 2.2.8  C:\Users\szoninski\Documents\Atmel Studio\7.0\projekt_assembl
                                  .equ	USBS	= 3	; Stop Bit Select
                                  .equ	UPM0	= 4	; Parity Mode Bit 0
                                  .equ	UPM1	= 5	; Parity Mode Bit 1
-                                 .equ	UMSEL	= 6	; USART Mode Select
+                                 .equ	UMSEL0 	= 6	; USART Mode Select 0
+                                 .equ 	UMSEL1 	= 7 ; USART Mode Select 1
+                                 .equ 	UCPHA  	= 1 ; USART MSPIM Clock Phase
+                                 .equ 	UDORD  	= 2 ; USART MSPIM Data Order 
                                  
                                  .equ	UBRR	= UBRRL	; For compatibility
                                  
@@ -440,6 +444,69 @@ AVRASM ver. 2.2.8  C:\Users\szoninski\Documents\Atmel Studio\7.0\projekt_assembl
                                  .equ	PINA2	= 2	; Input Pins, Port A bit 2
                                  
                                  
+                                 ; ***** USI **************************
+                                 ; USIDR - USI Data Register
+                                 .equ	USIDR0	= 0	; USI Data Register bit 0
+                                 .equ	USIDR1	= 1	; USI Data Register bit 1
+                                 .equ	USIDR2	= 2	; USI Data Register bit 2
+                                 .equ	USIDR3	= 3	; USI Data Register bit 3
+                                 .equ	USIDR4	= 4	; USI Data Register bit 4
+                                 .equ	USIDR5	= 5	; USI Data Register bit 5
+                                 .equ	USIDR6	= 6	; USI Data Register bit 6
+                                 .equ	USIDR7	= 7	; USI Data Register bit 7
+                                 
+                                 ; USISR - USI Status Register
+                                 .equ	USICNT0	= 0	; USI Counter Value Bit 0
+                                 .equ	USICNT1	= 1	; USI Counter Value Bit 1
+                                 .equ	USICNT2	= 2	; USI Counter Value Bit 2
+                                 .equ	USICNT3	= 3	; USI Counter Value Bit 3
+                                 .equ	USIDC	= 4	; Data Output Collision
+                                 .equ	USIPF	= 5	; Stop Condition Flag
+                                 .equ	USIOIF	= 6	; Counter Overflow Interrupt Flag
+                                 .equ	USISIF	= 7	; Start Condition Interrupt Flag
+                                 
+                                 ; USICR - USI Control Register
+                                 .equ	USITC	= 0	; Toggle Clock Port Pin
+                                 .equ	USICLK	= 1	; Clock Strobe
+                                 .equ	USICS0	= 2	; USI Clock Source Select Bit 0
+                                 .equ	USICS1	= 3	; USI Clock Source Select Bit 1
+                                 .equ	USIWM0	= 4	; USI Wire Mode Bit 0
+                                 .equ	USIWM1	= 5	; USI Wire Mode Bit 1
+                                 .equ	USIOIE	= 6	; Counter Overflow Interrupt Enable
+                                 .equ	USISIE	= 7	; Start Condition Interrupt Enable
+                                 
+                                 
+                                 ; ***** EXTERNAL_INTERRUPT ***********
+                                 ; GIMSK - General Interrupt Mask Register
+                                 .equ  PCIE1 = 3 ;
+                                 .equ  PCIE2 = 4 ;
+                                 .equ	PCIE0	= 5	; 
+                                 .equ	INT0	= 6	; External Interrupt Request 0 Enable
+                                 .equ	INT1	= 7	; External Interrupt Request 1 Enable
+                                 
+                                 ; EIFR - Extended Interrupt Flag Register
+                                 .equ	GIFR	= EIFR	; For compatibility
+                                 .equ	PCIF0	= 5	; 
+                                 .equ  PCIF2	= 4   ;
+                                 .equ  PCIF1   = 3   ;
+                                 .equ	INTF0	= 6	; External Interrupt Flag 0
+                                 .equ	INTF1	= 7	; External Interrupt Flag 1
+                                 
+                                 ; PCMSK2 - Pin Change Interrupt Mask Register 2
+                                 .equ	PCINT11	= 0	; Pin Change Interrupt Mask 11
+                                 .equ	PCINT12	= 1	; Pin Change Interrupt Mask 12
+                                 .equ	PCINT13	= 2	; Pin Change Interrupt Mask 13
+                                 .equ	PCINT14	= 3	; Pin Change Interrupt Mask 14
+                                 .equ	PCINT15	= 4	; Pin Change Interrupt Mask 15
+                                 .equ	PCINT16	= 5	; Pin Change Interrupt Mask 16
+                                 .equ	PCINT17	= 6	; Pin Change Interrupt Mask 17
+                                 
+                                 ; PCMSK1 - Pin Change Interrupt Mask Register 1
+                                 .equ	PCINT8	= 0	; Pin Change Interrupt Mask 8
+                                 .equ	PCINT9	= 1	; Pin Change Interrupt Mask 9
+                                 .equ	PCINT10	= 2	; Pin Change Interrupt Mask 10
+                                 
+                                 
                                  ; ***** CPU **************************
                                  ; SREG - Status Register
                                  .equ	SREG_C	= 0	; Carry Flag
@@ -535,37 +602,15 @@ AVRASM ver. 2.2.8  C:\Users\szoninski\Documents\Atmel Studio\7.0\projekt_assembl
                                  .equ	GPIOR06	= 6	; General Purpose I/O Register 0 bit 6
                                  .equ	GPIOR07	= 7	; General Purpose I/O Register 0 bit 7
                                  
+                                 ; PRR - Power reduction register
+                                 .equ	PRUSART	= 0	; 
+                                 .equ	PRUSI	= 1	; 
+                                 .equ	PRTIM0	= 2	; 
+                                 .equ	PRTIM1	= 3	; 
                                  
-                                 ; ***** USI **************************
-                                 ; USIDR - USI Data Register
-                                 .equ	USIDR0	= 0	; USI Data Register bit 0
-                                 .equ	USIDR1	= 1	; USI Data Register bit 1
-                                 .equ	USIDR2	= 2	; USI Data Register bit 2
-                                 .equ	USIDR3	= 3	; USI Data Register bit 3
-                                 .equ	USIDR4	= 4	; USI Data Register bit 4
-                                 .equ	USIDR5	= 5	; USI Data Register bit 5
-                                 .equ	USIDR6	= 6	; USI Data Register bit 6
-                                 .equ	USIDR7	= 7	; USI Data Register bit 7
-                                 
-                                 ; USISR - USI Status Register
-                                 .equ	USICNT0	= 0	; USI Counter Value Bit 0
-                                 .equ	USICNT1	= 1	; USI Counter Value Bit 1
-                                 .equ	USICNT2	= 2	; USI Counter Value Bit 2
-                                 .equ	USICNT3	= 3	; USI Counter Value Bit 3
-                                 .equ	USIDC	= 4	; Data Output Collision
-                                 .equ	USIPF	= 5	; Stop Condition Flag
-                                 .equ	USIOIF	= 6	; Counter Overflow Interrupt Flag
-                                 .equ	USISIF	= 7	; Start Condition Interrupt Flag
-                                 
-                                 ; USICR - USI Control Register
-                                 .equ	USITC	= 0	; Toggle Clock Port Pin
-                                 .equ	USICLK	= 1	; Clock Strobe
-                                 .equ	USICS0	= 2	; USI Clock Source Select Bit 0
-                                 .equ	USICS1	= 3	; USI Clock Source Select Bit 1
-                                 .equ	USIWM0	= 4	; USI Wire Mode Bit 0
-                                 .equ	USIWM1	= 5	; USI Wire Mode Bit 1
-                                 .equ	USIOIE	= 6	; Counter Overflow Interrupt Enable
-                                 .equ	USISIE	= 7	; Start Condition Interrupt Enable
+                                 ; BODCR - BOD control register
+                                 .equ	BPDSE	= 0	; 
+                                 .equ	BPDS	= 1	; 
                                  
                                  
                                  
@@ -651,7 +696,8 @@ AVRASM ver. 2.2.8  C:\Users\szoninski\Documents\Atmel Studio\7.0\projekt_assembl
                                  .equ	UTXCaddr	= 0x0009	; USART, Tx Complete
                                  .equ	UTXC0addr	= 0x0009	; For compatibility
                                  .equ	ACIaddr	= 0x000a	; Analog Comparator
-                                 .equ	PCIaddr	= 0x000b	; 
+                                 .equ	PCIBaddr	= 0x000b	; Pin Change Interrupt Request B
+                                 .equ	PCIaddr	= 0x000b	; For compatibility
                                  .equ	OC1Baddr	= 0x000c	; 
                                  .equ	OC0Aaddr	= 0x000d	; 
                                  .equ	OC0Baddr	= 0x000e	; 
@@ -659,94 +705,366 @@ AVRASM ver. 2.2.8  C:\Users\szoninski\Documents\Atmel Studio\7.0\projekt_assembl
                                  .equ	USI_OVFaddr	= 0x0010	; USI Overflow
                                  .equ	ERDYaddr	= 0x0011	; 
                                  .equ	WDTaddr	= 0x0012	; Watchdog Timer Overflow
+                                 .equ	PCIAaddr	= 0x0013	; Pin Change Interrupt Request A
+                                 .equ	PCIDaddr	= 0x0014	; Pin Change Interrupt Request D
                                  
-                                 .equ	INT_VECTORS_SIZE	= 19	; size in words
+                                 .equ	INT_VECTORS_SIZE	= 21	; size in words
                                  
-                                 #endif  /* _TN2313DEF_INC_ */
+                                 #endif  /* _TN2313ADEF_INC_ */
                                  
                                  ; ***** END OF FILE ******************************************************
                                  
-                                 .equ Segments_P = PORTD
+000000 c006                      .org 0    rjmp _main
+                                 ; segment pami?ci kodu programu  
+                                 ; skok po resecie (do programu g?ównego) 
+000004 c000                      .org OC1Aaddr  rjmp _timer_isr ; skok do obs?ugi przerwania timera 
+                                 
+                                 _timer_isr:    
+                                 ; procedura obs?ugi przerwania timera 
+000005 9403                          inc R0  
+000006 9518                          reti    
+                                 ; jaki? kod 
+                                 ; powrót z procedury obs?ugi przerwania (reti zamiast ret)  
+                                 
+                                 .def Segment_0 = R2
+                                 .def Segment_1 = R3
+                                 .def Segment_2 = R4
+                                 .def Segment_3 = R5
+                                 
+                                 .def Digit_0 = R10
+                                 .def Digit_1 = R11
+                                 .def Digit_2 = R12
+                                 .def Digit_3 = R13
+                                 
+                                 .def PulseEdgeCtrL=R0 //zadanie 44
+                                 .def PulseEdgeCtrH=R1 
+                                 
+                                 .equ Segments_P = PORTB
+                                 .equ Digits_P = PORTD
                                  
                                  .macro LOAD_CONST
                                      ldi @1, low(@2)
                                      ldi @0, high(@2)
                                  .endmacro
                                  
-                                 .macro DELAY_MS
-                                     LOAD_CONST R17,R16, @0
-                                     rcall  DelayInMs
+                                 .macro SHOW_DIGIT
+                                     out Segments_P, @0
+                                     mov R16, @1
+                                     rcall DigitTo7segCode
+                                     out Digits_P, R16
+                                     rcall DelayInMs
+                                 .endmacro
+                                 
+                                 .macro SET_DIGIT
+                                     ldi R29, @0
+                                     rcall Select_Segment
+                                 .endmacro
+                                 
+                                 .macro Add_Number
+                                     ldi R16, @0
+                                     mov @1, R16
                                  .endmacro
                                  
                                  ; Main
                                  
-000000 e10e                      ldi R16, $1E
-000001 2e00                      mov R0, R16 ; DDRB
-000002 e70f                      ldi R16, $7F
-000003 2e20                      mov R2, R16 ; DDRD
-000004 e30f                      ldi R16, $3F
-000005 2e30                      mov R3, R16; PORTD for 0
-000006 e002                      ldi R16, $2
-000007 2e40                      mov R4, R16
-000008 e230                      ldi R19, $20
+                                 _main:
+                                 
+000007 e10e                      ldi R16, $1E
+000008 2e00                      mov R0, R16 ; DDRB
+000009 e70f                      ldi R16, $7F
+00000a 2e60                      mov R6, R16 ; DDRD
+                                 
+00000b e009
+00000c 2ea0                      Add_Number 9, Digit_0
+00000d e008
+00000e 2eb0                      Add_Number 8, Digit_1
+00000f e007
+000010 2ec0                      Add_Number 7, Digit_2
+000011 e006
+000012 2ed0                      Add_Number 6, Digit_3
+                                 
+000013 e002                      ldi R16, $2
+000014 2e20                      mov Segment_0, R16
+000015 e004                      ldi R16, $4
+000016 2e30                      mov Segment_1, R16
+000017 e008                      ldi R16, $8
+000018 2e40                      mov Segment_2, R16
+000019 e100                      ldi R16, $10
+00001a 2e50                      mov Segment_3, R16
                                   
-000009 ba07                      out DDRB, R0
-00000a ba21                      out DDRD, R2
-00000b ba32                      out Segments_P, R3
+00001b ba07                      out DDRB, R0
+00001c ba61                      out DDRD, R6
+                                 
+00001d 2400                      clr PulseEdgeCtrL
+00001e 2411                      clr PulseEdgeCtrH
                                  
                                  Main_loop:
-00000c ba48                          out Digits_P, R4
-00000d ef0a
-00000e e010
-00000f d007                          DELAY_MS 250
-000010 0c44                          LSL R4
-000011 1643                          cp R4, R19
-000012 f7c9                          brne Main_loop
+00001f 2d00                          mov R16, PulseEdgeCtrL
+000020 2d11                          mov R17, PulseEdgeCtrH
                                  
-000013 e042                          ldi R20, $2
-000014 2e44                          mov R4, R20
+000021 d08a                          rcall NumberToDigits
                                  
-000015 cff6                      rjmp Main_loop
+000022 2ea0                          mov Digit_0, R16
+000023 2eb1                          mov Digit_1, R17
+000024 2ec2                          mov Digit_2, R18
+000025 2ed3                          mov Digit_3, R19
                                  
-000016 0000                      nop
+000026 e0d0
+000027 d047                          SET_DIGIT 0
+000028 e0d1
+000029 d045                          SET_DIGIT 1
+00002a e0d2
+00002b d043                          SET_DIGIT 2
+00002c e0d3
+00002d d041                          SET_DIGIT 3
+                                 
+00002e e001                          ldi R16, 1
+00002f 0e00                          add PulseEdgeCtrL, R16
+                                 
+000030 2700                          clr R16
+                                 
+000031 1e10                          adc PulseEdgeCtrH, R16
+                                 
+000032 2d00                          mov R16, PulseEdgeCtrL
+000033 2d11                          mov R17, PulseEdgeCtrH
+                                 
+000034 e120
+000035 e237                          LOAD_CONST R19, R18, 10000
+000036 d063                          rcall Divide
+                                 
+000037 2e00                          mov PulseEdgeCtrL, R16
+000038 2e11                          mov PulseEdgeCtrH, R17
+                                 
+000039 2700                          clr R16
+00003a 2711                          clr R17
+00003b 2722                          clr R18
+00003c 2733                          clr R19
+                                 
+00003d cfe1                      rjmp Main_loop
+                                 
+00003e 0000                      nop
                                  
                                  ; Function
                                  DelayInMs:
-000017 930f                              push R16
-000018 931f                              push R17
-000019 938f                              push R24
-00001a 939f                              push R25
+00003f 93bf                          push R27
+000040 93af                          push R26
+000041 938f                          push R24
+000042 939f                          push R25
+                                 
+000043 e0a5
+000044 e0b0                          LOAD_CONST R27,R26, 5 ; time in ms
                                  
                                      Sleep_loop:
                                  
-00001b e38f
-00001c e096                              LOAD_CONST R25,R24, $063F
+000045 e38f
+000046 e096                              LOAD_CONST R25,R24, $063F
                                  
-00001d d009                              rcall DelayOneMs
+000047 d008                              rcall DelayOneMs
                                  
-00001e 0000                              nop
+000048 0000                              nop
                                  
-00001f 5001                              subi R16, 1
-000020 4010                              sbci R17, 0
-000021 f7c9                              brne Sleep_loop
+000049 9711                              sbiw R27:R26, 1
+00004a f7d1                              brne Sleep_loop
                                  
-000022 919f                          pop R25
-000023 918f                          pop R24
-000024 911f                          pop R17
-000025 910f                          pop R16
-000026 9508                          ret
+00004b 919f                          pop R25
+00004c 918f                          pop R24
+00004d 91af                          pop R26
+00004e 91bf                          pop R27
+00004f 9508                          ret
                                  
                                  DelayOneMs:
-000027 938f                          push R24
-000028 939f                          push R25
+000050 938f                          push R24
+000051 939f                          push R25
                                  
                                      Delay_loop:
-000029 0000                              nop
-00002a 9701                              sbiw R25:R24, 1
-00002b f7e9                          brne Delay_loop
+000052 0000                              nop
+000053 9701                              sbiw R25:R24, 1
+000054 f7e9                          brne Delay_loop
                                          
-00002c 919f                          pop R25
-00002d 918f                          pop R24
+000055 919f                          pop R25
+000056 918f                          pop R24
+000057 9508                          ret
+                                 
+                                 DigitTo7segCode:
+000058 931f                          push R17
+000059 93ef                          push R30
+00005a 93ff                          push R31
+                                 
+00005b e010                          ldi R17, 0
+00005c ede4                          ldi R30, low(Seg_code<<1)
+00005d e0f0                          ldi R31, high(Seg_code<<1)
+                                 
+00005e 1701                          cp R16, R17
+00005f f429                          brne Continue
+                                     End:
+000060 9104                              lpm R16, Z
+                                 
+000061 91ff                              pop R31
+000062 91ef                              pop R30
+000063 911f                              pop R17
+                                 
+000064 9508                              ret
+                                     Continue:
+000065 9631                              adiw R30:R31,1
+000066 9513                              inc R17
+000067 1701                              cp R16, R17
+000068 f3b9                              breq End
+000069 cffb                              rjmp Continue
+                                     
+00006a 063f
+00006b 4f5b
+00006c 6d66
+00006d 077d
+00006e 677f                      Seg_code: .db 0x3F, 0x06, 0x5B, 0x4F, 0x66, 0x6D, 0x7D, 0x07, 0x7F, 0x67
+                                 
+                                 Select_Segment:
+00006f 930f                          push R16
+000070 e000                          ldi R16, 0
+                                 
+000071 170d                          cp R16, R29
+000072 f059                          breq Zero
+000073 9503                          inc R16
+000074 170d                          cp R16, R29
+000075 f079                          breq One
+000076 9503                          inc R16
+000077 170d                          cp R16, R29
+000078 f099                          breq Two
+000079 9503                          inc R16
+00007a 170d                          cp R16, R29
+00007b f0b9                          breq Three
+                                 
+00007c 910f                          pop R16
+00007d 9508                          ret
+                                 
+                                     Zero:
+00007e 910f                              pop R16
+00007f ba28
+000080 2d0a
+000081 dfd6
+000082 bb02
+000083 dfbb                              SHOW_DIGIT Segment_0, Digit_0
+000084 9508                              ret
+                                     One:
+000085 910f                              pop R16
+000086 ba38
+000087 2d0b
+000088 dfcf
+000089 bb02
+00008a dfb4                              SHOW_DIGIT Segment_1, Digit_1
+00008b 9508                              ret
+                                     Two:
+00008c 910f                              pop R16
+00008d ba48
+00008e 2d0c
+00008f dfc8
+000090 bb02
+000091 dfad                              SHOW_DIGIT Segment_2, Digit_2
+000092 9508                              ret
+                                     Three:
+000093 910f                              pop R16
+000094 ba58
+000095 2d0d
+000096 dfc1
+000097 bb02
+000098 dfa6                              SHOW_DIGIT Segment_3, Digit_3
+000099 9508                              ret
+                                 
+                                 Divide:
+00009a 938f                          push R24
+00009b 939f                          push R25
+                                 
+                                     ;*** Divide *** 
+                                     ; X/Y -> Quotient,Remainder 
+                                     ; Input/Output: R16-19, Internal R24-25 
+                                     ; inputs 
+                                     .def XL=R16 ; divident   
+                                     .def XH=R17  
+                                     .def YL=R18 ; divisor 
+                                     .def YH=R19  
+                                     ; outputs 
+                                     .def RL=R16 ; remainder  
+                                     .def RH=R17  
+                                     .def QL=R18 ; quotient 
+                                     .def QH=R19  
+                                     ; internal 
+                                     .def QCtrL=R24 
+                                     .def QCtrH=R25  
+                                 
+00009c e090                          ldi QCtrH, 0
+00009d e080                          ldi QCtrL, 0
+                                 
+00009e 1702                          cp XL, YL
+00009f 0713                          cpc XH, YH
+0000a0 f030                          brlo End_Loop
+                                 
+                                     Loop:
+0000a1 1b02                              sub XL, YL
+0000a2 0b13                              sbc XH, YH 
+                                 
+0000a3 9601                              adiw QCtrH:QCtrL, 1
+                                 
+0000a4 1702                              cp XL, YL
+0000a5 0713                              cpc XH, YH
+0000a6 f7d0                              brsh Loop
+                                 
+                                     End_Loop:
+                                 
+0000a7 2f28                          mov QL, QCtrL
+0000a8 2f39                          mov QH, QCtrH
+                                     
+0000a9 919f                          pop R25
+0000aa 918f                          pop R24
+                                 
+0000ab 9508                          ret
+                                  
+                                 NumberToDigits:
+0000ac 936f                          push R22
+0000ad 937f                          push R23
+0000ae 938f                          push R24
+0000af 939f                          push R25
+                                 
+                                     ;*** NumberToDigits ***						//zadanie 43
+                                     ;input : Number: R16-17 
+                                     ;output: Digits: R16-19 
+                                     ;internals: X_R,Y_R,Q_R,R_R - see _Divide 
+                                     ;internals 
+                                     .def Dig0=R22 ; Digits temps 
+                                     .def Dig1=R23 ;  
+                                     .def Dig2=R24 ;  
+                                     .def Dig3=R25 ; 
+                                 
+0000b0 ee28
+0000b1 e033                          LOAD_CONST YH, YL, 1000
+                                 
+0000b2 dfe7                          rcall Divide
+                                 
+0000b3 2f62                          mov Dig0, QL
+                                 
+0000b4 e624
+0000b5 e030                          LOAD_CONST YH, YL, 100
+                                 
+0000b6 dfe3                          rcall Divide
+                                 
+0000b7 2f72                          mov Dig1, QL
+                                 
+0000b8 e02a
+0000b9 e030                          LOAD_CONST YH, YL, 10
+                                 
+0000ba dfdf                          rcall Divide
+                                 
+0000bb 2f82                          mov Dig2, QL
+0000bc 2f90                          mov Dig3, RL
+                                 
+0000bd 2f06                          mov R16, Dig0
+0000be 2f17                          mov R17, Dig1
+0000bf 2f28                          mov R18, Dig2
+0000c0 2f39                          mov R19, Dig3
+                                 
+0000c1 919f                          pop R25
+0000c2 918f                          pop R24
+0000c3 917f                          pop R23
+0000c4 916f                          pop R22
+                                 
 
 
 RESOURCE USE INFORMATION
@@ -763,40 +1081,40 @@ counted separately from r26..r31 here.
 
 .dseg memory usage only counts static data declared with .byte
 
-"ATtiny2313" register use summary:
-x  :   0 y  :   0 z  :   0 r0 :   2 r1 :   0 r2 :   2 r3 :   2 r4 :   5 
-r5 :   0 r6 :   0 r7 :   0 r8 :   0 r9 :   0 r10:   0 r11:   0 r12:   0 
-r13:   0 r14:   0 r15:   0 r16:  12 r17:   4 r18:   0 r19:   2 r20:   2 
-r21:   0 r22:   0 r23:   0 r24:   6 r25:   6 r26:   0 r27:   0 r28:   0 
-r29:   0 r30:   0 r31:   0 
-Registers used: 10 out of 35 (28.6%)
+"ATtiny2313A" register use summary:
+x  :   0 y  :   0 z  :   1 r0 :   8 r1 :   5 r2 :   2 r3 :   2 r4 :   2 
+r5 :   2 r6 :   2 r7 :   0 r8 :   0 r9 :   0 r10:   3 r11:   3 r12:   3 
+r13:   3 r14:   0 r15:   0 r16:  59 r17:  15 r18:  14 r19:  11 r20:   0 
+r21:   0 r22:   4 r23:   4 r24:  15 r25:  15 r26:   4 r27:   4 r28:   0 
+r29:   8 r30:   4 r31:   4 
+Registers used: 25 out of 35 (71.4%)
 
-"ATtiny2313" instruction use summary:
-.lds  :   0 .sts  :   0 adc   :   0 add   :   0 adiw  :   0 and   :   0 
+"ATtiny2313A" instruction use summary:
+.lds  :   0 .sts  :   0 adc   :   1 add   :   1 adiw  :   2 and   :   0 
 andi  :   0 asr   :   0 bclr  :   0 bld   :   0 brbc  :   0 brbs  :   0 
-brcc  :   0 brcs  :   0 break :   0 breq  :   0 brge  :   0 brhc  :   0 
-brhs  :   0 brid  :   0 brie  :   0 brlo  :   0 brlt  :   0 brmi  :   0 
-brne  :   3 brpl  :   0 brsh  :   0 brtc  :   0 brts  :   0 brvc  :   0 
+brcc  :   0 brcs  :   0 break :   0 breq  :   5 brge  :   0 brhc  :   0 
+brhs  :   0 brid  :   0 brie  :   0 brlo  :   1 brlt  :   0 brmi  :   0 
+brne  :   3 brpl  :   0 brsh  :   1 brtc  :   0 brts  :   0 brvc  :   0 
 brvs  :   0 bset  :   0 bst   :   0 cbi   :   0 cbr   :   0 clc   :   0 
-clh   :   0 cli   :   0 cln   :   0 clr   :   0 cls   :   0 clt   :   0 
-clv   :   0 clz   :   0 com   :   0 cp    :   1 cpc   :   0 cpi   :   0 
+clh   :   0 cli   :   0 cln   :   0 clr   :   7 cls   :   0 clt   :   0 
+clv   :   0 clz   :   0 com   :   0 cp    :   8 cpc   :   2 cpi   :   0 
 cpse  :   0 dec   :   0 eor   :   0 icall :   0 ijmp  :   0 in    :   0 
-inc   :   0 ld    :   0 ldd   :   0 ldi   :  10 lds   :   0 lpm   :   0 
-lsl   :   1 lsr   :   0 mov   :   5 movw  :   0 neg   :   0 nop   :   3 
-or    :   0 ori   :   0 out   :   4 pop   :   6 push  :   6 rcall :   2 
-ret   :   2 reti  :   0 rjmp  :   1 rol   :   0 ror   :   0 sbc   :   0 
-sbci  :   1 sbi   :   0 sbic  :   0 sbis  :   0 sbiw  :   1 sbr   :   0 
+inc   :   5 ld    :   0 ldd   :   0 ldi   :  33 lds   :   0 lpm   :   2 
+lsl   :   0 lsr   :   0 mov   :  34 movw  :   0 neg   :   0 nop   :   3 
+or    :   0 ori   :   0 out   :  10 pop   :  20 push  :  16 rcall :  18 
+ret   :  10 reti  :   1 rjmp  :   4 rol   :   0 ror   :   0 sbc   :   1 
+sbci  :   0 sbi   :   0 sbic  :   0 sbis  :   0 sbiw  :   2 sbr   :   0 
 sbrc  :   0 sbrs  :   0 sec   :   0 seh   :   0 sei   :   0 sen   :   0 
 ser   :   0 ses   :   0 set   :   0 sev   :   0 sez   :   0 sleep :   0 
-spm   :   0 st    :   0 std   :   0 sts   :   0 sub   :   0 subi  :   1 
+spm   :   0 st    :   0 std   :   0 sts   :   0 sub   :   1 subi  :   0 
 swap  :   0 tst   :   0 wdr   :   0 
-Instructions used: 15 out of 105 (14.3%)
+Instructions used: 25 out of 105 (23.8%)
 
-"ATtiny2313" memory use summary [bytes]:
+"ATtiny2313A" memory use summary [bytes]:
 Segment   Begin    End      Code   Data   Used    Size   Use%
 ---------------------------------------------------------------
-[.cseg] 0x000000 0x00005e     94      0     94    2048   4.6%
+[.cseg] 0x000000 0x00018c    380     10    390    2048  19.0%
 [.dseg] 0x000060 0x000060      0      0      0     128   0.0%
 [.eseg] 0x000000 0x000000      0      0      0     128   0.0%
 
-Assembly complete, 0 errors, 0 warnings
+Assembly complete, 0 errors, 10 warnings
