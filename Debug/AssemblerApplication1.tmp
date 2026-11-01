@@ -1,6 +1,6 @@
 <ASSEMBLER_INFO>
  <VERSION>2.2.8</VERSION>
- <DEVICE>"ATtiny2313"</DEVICE>
+ <DEVICE>"ATtiny2313A"</DEVICE>
  <WORKING_DIR>C:\Users\szoninski\Documents\Atmel Studio\7.0\projekt_assembler_pocz\AssemblerApplication1\Debug</WORKING_DIR>
  <INCLUDE_PATH>
   <DIR>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATtiny_DFP\1.10.348\avrasm\inc</DIR>
@@ -9,7 +9,7 @@
  </INCLUDE_PATH>
  <SOURCE_FILE>C:\Users\szoninski\Documents\Atmel Studio\7.0\projekt_assembler_pocz\AssemblerApplication1\main.asm</SOURCE_FILE>
  <INCLUDED_FILES>
-  <FILE>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATtiny_DFP\1.10.348\avrasm\inc\tn2313def.inc</FILE>
+  <FILE>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATtiny_DFP\1.10.348\avrasm\inc\tn2313Adef.inc</FILE>
  </INCLUDED_FILES>
  <OBJECT_FILES>
   <FILE>C:\Users\szoninski\Documents\Atmel Studio\7.0\projekt_assembler_pocz\AssemblerApplication1\Debug\AssemblerApplication1.obj</FILE>
@@ -22,10 +22,19 @@
   <FILE>AssemblerApplication1.lss</FILE>
  </OUTPUT_FILES>
  <LABELS>
-  <Main_loop><FILE>C:\Users\szoninski\Documents\Atmel Studio\7.0\projekt_assembler_pocz\AssemblerApplication1\main.asm</FILE><LINE>30</LINE></Main_loop>
-  <DelayInMs><FILE>C:\Users\szoninski\Documents\Atmel Studio\7.0\projekt_assembler_pocz\AssemblerApplication1\main.asm</FILE><LINE>45</LINE></DelayInMs>
-  <Sleep_loop><FILE>C:\Users\szoninski\Documents\Atmel Studio\7.0\projekt_assembler_pocz\AssemblerApplication1\main.asm</FILE><LINE>51</LINE></Sleep_loop>
-  <DelayOneMs><FILE>C:\Users\szoninski\Documents\Atmel Studio\7.0\projekt_assembler_pocz\AssemblerApplication1\main.asm</FILE><LINE>69</LINE></DelayOneMs>
-  <Delay_loop><FILE>C:\Users\szoninski\Documents\Atmel Studio\7.0\projekt_assembler_pocz\AssemblerApplication1\main.asm</FILE><LINE>73</LINE></Delay_loop>
+  <Main_loop><FILE>C:\Users\szoninski\Documents\Atmel Studio\7.0\projekt_assembler_pocz\AssemblerApplication1\main.asm</FILE><LINE>56</LINE></Main_loop>
+  <DigitTo7segCode><FILE>C:\Users\szoninski\Documents\Atmel Studio\7.0\projekt_assembler_pocz\AssemblerApplication1\main.asm</FILE><LINE>127</LINE></DigitTo7segCode>
+  <DelayInMs><FILE>C:\Users\szoninski\Documents\Atmel Studio\7.0\projekt_assembler_pocz\AssemblerApplication1\main.asm</FILE><LINE>89</LINE></DelayInMs>
+  <Sleep_loop><FILE>C:\Users\szoninski\Documents\Atmel Studio\7.0\projekt_assembler_pocz\AssemblerApplication1\main.asm</FILE><LINE>97</LINE></Sleep_loop>
+  <DelayOneMs><FILE>C:\Users\szoninski\Documents\Atmel Studio\7.0\projekt_assembler_pocz\AssemblerApplication1\main.asm</FILE><LINE>114</LINE></DelayOneMs>
+  <Delay_loop><FILE>C:\Users\szoninski\Documents\Atmel Studio\7.0\projekt_assembler_pocz\AssemblerApplication1\main.asm</FILE><LINE>118</LINE></Delay_loop>
+  <Seg_code><FILE>C:\Users\szoninski\Documents\Atmel Studio\7.0\projekt_assembler_pocz\AssemblerApplication1\main.asm</FILE><LINE>153</LINE></Seg_code>
+  <Continue><FILE>C:\Users\szoninski\Documents\Atmel Studio\7.0\projekt_assembler_pocz\AssemblerApplication1\main.asm</FILE><LINE>146</LINE></Continue>
+  <End><FILE>C:\Users\szoninski\Documents\Atmel Studio\7.0\projekt_assembler_pocz\AssemblerApplication1\main.asm</FILE><LINE>138</LINE></End>
+  <Select_Segment><FILE>C:\Users\szoninski\Documents\Atmel Studio\7.0\projekt_assembler_pocz\AssemblerApplication1\main.asm</FILE><LINE>155</LINE></Select_Segment>
+  <Zero><FILE>C:\Users\szoninski\Documents\Atmel Studio\7.0\projekt_assembler_pocz\AssemblerApplication1\main.asm</FILE><LINE>174</LINE></Zero>
+  <One><FILE>C:\Users\szoninski\Documents\Atmel Studio\7.0\projekt_assembler_pocz\AssemblerApplication1\main.asm</FILE><LINE>178</LINE></One>
+  <Two><FILE>C:\Users\szoninski\Documents\Atmel Studio\7.0\projekt_assembler_pocz\AssemblerApplication1\main.asm</FILE><LINE>182</LINE></Two>
+  <Three><FILE>C:\Users\szoninski\Documents\Atmel Studio\7.0\projekt_assembler_pocz\AssemblerApplication1\main.asm</FILE><LINE>186</LINE></Three>
  </LABELS>
 </ASSEMBLER_INFO>
